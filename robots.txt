@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://farah.ahmadhilal-design.fr/sitemap.xml
