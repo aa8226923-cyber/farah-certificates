@@ -1,0 +1,44 @@
+{
+  "name": "Farah Ahmad Hilal Certificates",
+  "short_name": "Farah Certificates",
+  "lang": "fr",
+  "dir": "ltr",
+  "description": "Créez des certificats et diplômes de reconnaissance luxueux pour écoles, institutions et entreprises : 50 modèles, listes en masse, PDF A4 paysage prêt à imprimer, 10 langues. Aperçu gratuit, 14,99 € en une fois.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0b1f3a",
+  "background_color": "#fbf8f1",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
