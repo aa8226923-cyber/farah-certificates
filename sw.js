@@ -1,7 +1,7 @@
 /* Farah Ahmad Hilal Certificates — offline shell (network-first for pages) */
 "use strict";
-var CACHE = "farah-certificates-pwa-v100";
-var SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png"];
+var CACHE = "farah-certificates-pwa-v101";
+var SHELL = ["./", "./index.html", "./manifest.webmanifest", "./icon-192.png", "./icon-512.png", "./logo.webp"];
 self.addEventListener("install", function (event) {
   event.waitUntil(caches.open(CACHE).then(function (cache) { return cache.addAll(SHELL); }).then(function () { return self.skipWaiting(); }));
 });
