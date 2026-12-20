@@ -157,6 +157,19 @@ body.rail-collapsed .siterail a{justify-content:center;padding:6px 2px}
 <select id="langSel" aria-label="Language">
 <option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="ar">العربية</option><option value="nl">Nederlands</option><option value="tr">Türkçe</option><option value="ru">Русский</option>
 </select></header>
+<style>
+@media(max-width:768px){
+header{flex-wrap:wrap;justify-content:flex-start;align-items:center;padding:8px 12px;gap:6px 10px}
+.brandlogo{order:1;flex:0 0 auto;padding:2px 5px 3px;border-radius:9px}
+.brandlogo img{width:54px}
+.brandcap{font-size:8.5px;white-space:nowrap}
+header .logo{order:2;flex:1 1 0;min-width:0;font-size:17px;line-height:1.25}
+header .logo small{font-size:7.5px;letter-spacing:1.6px;line-height:1.5}
+#langSel{order:3;flex:0 0 auto;max-width:112px;font-size:13px;padding:6px 8px}
+}
+@media(max-width:400px){header .logo{font-size:15.5px}#langSel{max-width:100px}}
+</style>
+
 
 <style>
 .heroStrip{position:relative;height:clamp(250px,44vw,390px);overflow:hidden;background:#0b1f3a;border-bottom:2px solid #c9a45c}
