@@ -158,6 +158,36 @@ body.rail-collapsed .siterail a{justify-content:center;padding:6px 2px}
 <option value="fr">Français</option><option value="en">English</option><option value="es">Español</option><option value="pt">Português</option><option value="de">Deutsch</option><option value="it">Italiano</option><option value="ar">العربية</option><option value="nl">Nederlands</option><option value="tr">Türkçe</option><option value="ru">Русский</option>
 </select></header>
 
+<style>
+.heroStrip{position:relative;height:clamp(250px,44vw,390px);overflow:hidden;background:#0b1f3a;border-bottom:2px solid #c9a45c}
+.heroStrip video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.heroStrip .hovl{position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,31,58,.55),rgba(11,31,58,.25) 45%,rgba(11,31,58,.72))}
+.heroStrip .hcap{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:20px;color:#f6efdd;z-index:2}
+.heroStrip .hcap b{font-family:"Playfair Display",serif;font-size:clamp(26px,5.4vw,46px);font-weight:600;line-height:1.15;text-shadow:0 2px 14px rgba(0,0,0,.55)}
+.heroStrip .hcap span{margin-top:8px;font-size:clamp(13px,2.4vw,17px);letter-spacing:.14em;text-transform:uppercase;color:#e8d5a8;text-shadow:0 1px 8px rgba(0,0,0,.6)}
+.heroStrip .hbtn{position:absolute;bottom:14px;inset-inline-end:14px;z-index:3;width:44px;height:44px;border-radius:50%;border:1px solid #c9a45c;background:rgba(11,31,58,.72);color:#f3e9d2;font-size:15px;cursor:pointer}
+.heroStrip .hcredit{position:absolute;bottom:8px;inset-inline-start:14px;z-index:3;margin:0;font-size:10px;color:rgba(246,239,221,.75)}
+</style>
+<section class="heroStrip" aria-label="Farah Ahmad Hilal Certificates">
+<video id="heroVid" muted loop playsinline preload="metadata" poster="poster.jpg" aria-hidden="true"><source src="hero.mp4" type="video/mp4"></video>
+<div class="hovl"></div>
+<div class="hcap"><b>Farah Ahmad Hilal Certificates</b><span id="heroSub">Certificats de reconnaissance</span></div>
+<button class="hbtn" id="heroBtn" type="button" aria-label="Mettre la vidéo en pause">❚❚</button>
+<p class="hcredit">Video: Coverr</p>
+</section>
+<script>
+(function(){
+var L={fr:["Certificats de reconnaissance","Mettre la vidéo en pause","Lire la vidéo"],en:["Certificates of recognition","Pause video","Play video"],es:["Certificados de reconocimiento","Pausar el vídeo","Reproducir el vídeo"],pt:["Certificados de reconhecimento","Pausar o vídeo","Reproduzir o vídeo"],de:["Anerkennungszertifikate","Video pausieren","Video abspielen"],it:["Certificati di riconoscimento","Metti in pausa il video","Riproduci il video"],ar:["شهادات تقدير","إيقاف الفيديو","تشغيل الفيديو"],nl:["Erkenningscertificaten","Video pauzeren","Video afspelen"],tr:["Takdir sertifikaları","Videoyu duraklat","Videoyu oynat"],ru:["Сертификаты признания","Приостановить видео","Воспроизвести видео"]};
+var v=document.getElementById("heroVid"),b=document.getElementById("heroBtn"),s=document.getElementById("heroSub"),sel=document.getElementById("langSel");
+function cur(){var l=(sel&&sel.value)||document.documentElement.lang||"fr";return L[l]?l:"fr"}
+function label(){var t=L[cur()];s.textContent=t[0];var paused=v.paused;b.textContent=paused?"▶":"❚❚";b.setAttribute("aria-label",paused?t[2]:t[1])}
+b.addEventListener("click",function(){if(v.paused){v.play()}else{v.pause()}setTimeout(label,60)});
+v.addEventListener("play",label);v.addEventListener("pause",label);
+if(sel)sel.addEventListener("change",function(){setTimeout(label,60)});
+if(window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches){v.removeAttribute("autoplay")}else{v.play().catch(function(){})}
+label();
+})();
+</script>
 <section class="hero">
 <h1 data-i18n-html="heroT"></h1><p data-i18n="heroP"></p>
 <p><a class="btn" href="#studio" data-i18n="cta"></a></p>
